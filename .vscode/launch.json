@@ -5,7 +5,8 @@
       "type": "java",
       "name": "Station (PostgreSQL tạm)",
       "request": "launch",
-      "mainClass": "dev.evcharging.station.TestStationApplication"
+      "mainClass": "dev.evcharging.station.TestStationApplication",
+      "vmArgs": "-Duser.timezone=UTC"
     }
   ]
 }

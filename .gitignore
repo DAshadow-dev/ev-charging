@@ -4,6 +4,7 @@ build/
 .vscode/*
 !.vscode/extensions.json
 !.vscode/launch.json
+!.vscode/settings.json
 *.iml
 .env
 roadmap-ban-ve-su-kien.md

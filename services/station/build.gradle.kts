@@ -32,3 +32,8 @@ dependencies {
 tasks.test {
     useJUnitPlatform()
 }
+
+// Services run in UTC everywhere. PostgreSQL also rejects legacy zone names such as Asia/Saigon,
+// which Java reports on Windows machines in Vietnam.
+tasks.withType<Test>().configureEach { systemProperty("user.timezone", "UTC") }
+tasks.withType<JavaExec>().configureEach { systemProperty("user.timezone", "UTC") }
