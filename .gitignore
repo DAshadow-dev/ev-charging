@@ -7,4 +7,4 @@ build/
 !.vscode/settings.json
 *.iml
 .env
-roadmap-ban-ve-su-kien.md
+bin/
