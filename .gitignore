@@ -1,0 +1,9 @@
+.gradle/
+build/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+*.iml
+.env
+roadmap-ban-ve-su-kien.md

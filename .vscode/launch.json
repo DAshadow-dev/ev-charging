@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Station (PostgreSQL tạm)",
+      "request": "launch",
+      "mainClass": "dev.evcharging.station.TestStationApplication"
+    }
+  ]
+}
